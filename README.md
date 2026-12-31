@@ -1,6 +1,21 @@
-# JustUs
+<h1 align="center"><img src=".github/assets/header.svg" width="100%" alt="JustUs: Random video and text chat" /></h1>
 
 A random video and text chat for the web. There are no profiles: add a few interests, pick a country and get matched with someone.
+
+## Start here
+
+**Use it**
+
+Run it on your computer with the steps below.
+
+**Get the code**
+
+```bash
+git clone https://github.com/rahilanw4r/JustUs.git
+cd JustUs
+```
+
+Then follow "Run locally".
 
 ## How it works
 
@@ -39,3 +54,9 @@ The web app includes a `netlify.toml`. Host `server/` on any Node.js host and se
 ## Status
 
 Beta. Reporting a user ends the chat and writes a server log line. There is no moderation system yet.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
+
+<p align="center"><img src=".github/assets/footer.svg" width="100%" alt="Made by Rahil Anwar" /></p>
