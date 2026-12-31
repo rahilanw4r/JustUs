@@ -13,7 +13,7 @@
     "express": "^4.21.2",
     "framer-motion": "^12.0.0",
     "lucide-react": "^0.474.0",
-    "next": "16.1.6",
+    "next": "^16.5.3",
     "react": "19.0.0",
     "react-dom": "19.0.0",
     "simple-peer": "^9.11.1",
@@ -27,8 +27,12 @@
     "@types/react-dom": "^19",
     "@types/simple-peer": "^9.11.9",
     "eslint": "^9",
-    "eslint-config-next": "16.1.6",
+    "eslint-config-next": "^16.5.3",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "overrides": {
+    "postcss": "^8.5.23",
+    "sharp": "^0.35.0"
   }
 }
